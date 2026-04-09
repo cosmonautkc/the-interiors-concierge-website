@@ -114,10 +114,6 @@ main {
     aspect-ratio: 3 / 4;
   }
 
-  .span-full-landscape {
-    aspect-ratio: 16 / 9;
-  }
-
   .span-three {
     grid-column: 1 / -1;
     grid-template-columns: repeat(3, 1fr);
