@@ -350,7 +350,6 @@ footer {
 }
 
 .footer-content .footer-email {
-  text-decoration: underline;
   cursor: pointer;
   margin-bottom: var(--sp-75);
   font-size: clamp(var(--text-xs), 3vw, var(--text-sm));
