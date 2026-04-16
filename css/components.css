@@ -19,6 +19,19 @@ header {
   margin-block: var(--nav-spacing);
 }
 
+.nav-bar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    hsla(17, 19%, 73%, 0.7) 0%,
+    hsla(16, 19%, 73%, 0) 100%
+  );
+  z-index: -1000;
+}
+
 .nav-links {
   display: none;
   font-size: var(--text-xs);
@@ -161,19 +174,6 @@ header {
   height: 100vh;
   position: relative;
   overflow: hidden;
-}
-
-.carousel::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(
-    to bottom,
-    hsla(17, 19%, 73%, 0.45) 0%,
-    hsla(17, 19%, 73%, 0.05) 100%
-  );
-  z-index: 1;
 }
 
 .carousel-track {
