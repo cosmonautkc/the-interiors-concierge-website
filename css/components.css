@@ -19,7 +19,7 @@ header {
   margin-block: var(--nav-spacing);
 }
 
-.nav-bar::after {
+.page-home .nav-bar::after {
   content: "";
   position: absolute;
   inset: 0;
