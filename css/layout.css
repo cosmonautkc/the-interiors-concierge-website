@@ -154,12 +154,17 @@ main {
 }
 
 /* Press grid */
+.container.press {
+  min-height: 100dvh;
+}
+
 .press-grid {
   display: grid;
-  place-items: center;
+  align-items: center;
+  justify-content: space-between;
   grid-template-columns: 1fr;
-  gap: clamp(var(--sp-150), 3vw, var(--sp-500));
-  margin-block: var(--sp-300);
+  gap: var(--sp-500);
+  margin-block: var(--sp-300) var(--sp-400);
 }
 
 @media (min-width: 768px) {

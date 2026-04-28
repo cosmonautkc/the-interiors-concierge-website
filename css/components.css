@@ -303,26 +303,20 @@ header {
 .press-card {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
   text-decoration: underline;
   gap: var(--sp-100);
 }
 
 .press-card img {
-  width: 100%;
-  height: 100%;
+  width: min(100%, 400px);
+  height: 500px;
   object-fit: cover;
-  aspect-ratio: 3 / 4;
+  object-position: center;
 }
 
 .press-card h3 {
   font-size: clamp(var(--text-3xl), 3vw, var(--text-h3));
-}
-
-@media (min-width: 768px) {
-  .press-card {
-    align-items: center;
-  }
 }
 
 /* About */
