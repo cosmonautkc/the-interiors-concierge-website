@@ -378,6 +378,7 @@ header {
 /* Footer */
 footer {
   background-color: var(--blue);
+  border: solid var(--sp-50) var(--brown);
 }
 
 .footer-content {
