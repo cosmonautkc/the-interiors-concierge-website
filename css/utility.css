@@ -9,3 +9,7 @@
 .temp-hover-container:hover img {
   transform: scale(1.045);
 }
+
+.coming-soon-card img {
+  border: solid var(--sp-50) var(--brown);
+}
