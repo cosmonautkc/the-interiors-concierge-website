@@ -49,7 +49,7 @@ main {
 }
 
 .swiper-slide {
-  width: 100%;
+  width: 40vh;
   height: auto;
   display: grid;
   place-items: center;
