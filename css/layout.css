@@ -94,14 +94,13 @@ main {
 
 .project-about {
   margin-inline: auto;
-  padding: clamp(var(--sp-150), 2vw, var(--sp-300));
 }
 
 .about-img {
   max-height: 500px;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1200px) {
   .project-about-layout,
   .project-about-layout-ls {
     flex-direction: row;
