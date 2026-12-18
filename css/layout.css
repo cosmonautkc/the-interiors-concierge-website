@@ -89,11 +89,12 @@ main {
   display: flex;
   flex-direction: column;
   gap: clamp(var(--sp-150), 4vw, var(--sp-700));
-  padding: clamp(var(--sp-150), 4vw, var(--sp-500));
+  padding: clamp(var(--sp-150), 2vw, var(--sp-300));
 }
 
 .project-about {
   margin-inline: auto;
+  padding: clamp(var(--sp-150), 2vw, var(--sp-300));
 }
 
 .about-img {
