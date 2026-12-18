@@ -2,6 +2,10 @@
   white-space: nowrap;
 }
 
+.disable-click {
+  pointer-events: none;
+}
+
 .temp-hover-container:hover img {
   transform: scale(1.045);
 }

@@ -284,43 +284,19 @@ header {
   height: clamp(10px, 1vw, 14px);
 }
 
-/* Project carousel */
-
-.swiper-pagination {
-  --swiper-pagination-color: var(--brown);
-  --swiper-pagination-bullet-size: 9px;
-  --swiper-pagination-bottom: 16px;
-}
-
-.swiper-lazy-preloader {
-  --swiper-preloader-color: var(--brown);
-}
-
 /* Project about */
 .project-about {
+  max-width: 1078px;
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
   justify-content: center;
   gap: var(--sp-75);
+  margin-block: var(--sp-150);
 }
 
 .project-about p {
-  font-size: clamp(var(--text-xxs), 2vw, var(--text-xs));
-  text-align: justify;
-}
-
-@media (min-width: 1024px) {
-  .project-about p {
-    font-size: clamp(var(--text-xs), 2vw, var(--text-md));
-  }
-}
-
-.about-img,
-.about-img-ls {
-  width: 100%;
-  height: auto;
-  display: block;
-  object-fit: contain;
+  font-size: clamp(var(--text-xs), 2vw, var(--text-md));
 }
 
 /* Press cards */
