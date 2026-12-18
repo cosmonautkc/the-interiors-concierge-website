@@ -56,8 +56,9 @@ main {
 }
 
 .swiper-slide img {
-  max-height: clamp(300px, 65vh, 1024px);
-  height: auto;
+  width: auto;
+  height: 100%;
+  max-height: 70vh;
   object-fit: cover;
 }
 
