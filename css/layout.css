@@ -89,15 +89,21 @@ main {
   display: flex;
   flex-direction: column;
   gap: clamp(var(--sp-150), 4vw, var(--sp-700));
-  padding: clamp(var(--sp-150), 2vw, var(--sp-300));
+  padding-block: clamp(var(--sp-150), 2vw, var(--sp-300));
 }
 
 .project-about {
   margin-inline: auto;
 }
 
-.about-img {
-  max-height: 500px;
+@media (min-width: 768px) {
+  .project-about-layout {
+    flex-direction: row;
+  }
+
+  .about-img {
+    max-width: 30%;
+  }
 }
 
 @media (min-width: 1200px) {
@@ -106,11 +112,6 @@ main {
     flex-direction: row;
   }
 
-  /* .project-about {
-    flex: 1;
-  } */
-
-  .about-img,
   .about-img-ls {
     max-width: 50%;
   }

@@ -309,6 +309,12 @@ header {
   text-align: justify;
 }
 
+@media (min-width: 1024px) {
+  .project-about p {
+    font-size: clamp(var(--text-xs), 2vw, var(--text-md));
+  }
+}
+
 .about-img,
 .about-img-ls {
   width: 100%;
