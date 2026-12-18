@@ -79,31 +79,33 @@ if (topBtn) {
   });
 }
 
-const swiper = new Swiper(".swiper", {
-  direction: "horizontal",
-  loop: true,
-  keyboard: true,
-  centeredSlides: true,
-  slidesPerView: 1,
-  spaceBetween: 12,
-  lazyPreloadPrevNext: 1,
+if (typeof Swiper !== "undefined" && document.querySelector(".swiper")) {
+  const swiper = new Swiper(".swiper", {
+    direction: "horizontal",
+    loop: true,
+    keyboard: true,
+    centeredSlides: true,
+    slidesPerView: 1,
+    spaceBetween: 12,
+    lazyPreloadPrevNext: 1,
 
-  pagination: {
-    el: ".swiper-pagination",
-    clickable: true,
-    dynamicBullets: true,
-    hideOnClick: true,
-  },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+      dynamicBullets: true,
+      hideOnClick: true,
+    },
 
-  breakpoints: {
-    768: {
-      slidesPerView: "auto",
+    breakpoints: {
+      768: {
+        slidesPerView: "auto",
+      },
+      1024: {
+        slidesPerView: "auto",
+      },
+      1440: {
+        slidesPerView: "auto",
+      },
     },
-    1024: {
-      slidesPerView: "auto",
-    },
-    1440: {
-      slidesPerView: "auto",
-    },
-  },
-});
+  });
+}
